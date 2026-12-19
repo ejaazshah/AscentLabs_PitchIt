@@ -22,7 +22,7 @@ li{
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    padding: 2rem;
+    /* padding: 2rem; */
     background-color: rgba(0, 0, 0, 0.9);
     color: white;
 }
@@ -36,30 +36,31 @@ li{
 
 
 .hero {
+    border: 10px;
     width: 100%;
-    min-height: 100vh;
+    min-height: 80vh;
     background-color: white;
-    background-image: url("./images/image_674f6a87.jpg");
+    background-image: url("./images/123.jfif");
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
     background-attachment: scroll;
-    padding: 1rem;
+    /* padding: 1rem; */
 }
 h1{
-  padding-top: 3rem;
-  margin-top: 6rem;
+  /* padding-top: 3rem; */
+  /* margin-top: 6rem; */
 }
 
 
-
+/* 
 @media (max-width: 1279px) {
     .nav {
         padding: 1.5rem;
     }
 }
 
-/* Tablet */
+
 @media (max-width: 1023px) {
     .nav ul {
         gap: 1rem;
@@ -70,7 +71,7 @@ h1{
     }
 }
 
-/* Mobile */
+
 @media (max-width: 767px) {
     .nav {
         padding: 1rem;
@@ -81,24 +82,99 @@ h1{
     }
 
     .hero {
-        width: 100%;
-        min-height: 50svh;
-        background-size: contain;
-        background-position: right center;
+        min-height: 45vw;
+        background-size: cover;
+        background-position: center;
+        padding: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
     }
 }
 
-/* Small Mobile */
+
 @media (max-width: 480px) {
-    .hero {
-      background-size:contain;
-        background-position: right center;
-    }
+      .hero {
+        min-height: 40svh;
+        background-position: 75% center;
+      }
+
 }
 
-/* Extra Small Mobile */
+
 @media (max-width: 360px) {
     .nav {
         padding: 0.75rem;
+    }
+} */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .nav {
+        padding: 1.5rem;
+    }
+
+    .nav ul {
+        gap: 1rem;
+    }
+
+    .hero {
+        min-height: 45vw;
+        background-size: cover;
+        background-position: center;
+
+        display: flex;
+        align-items: center;
+        padding: 1.5rem;
+    }
+
+    .hero h1 {
+        width: 45%;
+        font-size: 2rem;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .nav {
+        padding: 1rem;
+    }
+
+    .nav ul {
+        display: none;
+    }
+
+    .hero {
+        min-height: 45vw;
+        background-size: cover;
+        background-position: center;
+        padding: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .hero {
+        min-height: 45vw;
+        padding: 0.75rem;
+    }
+
+    .hero h1 {
+        font-size: 1.2rem;
+        width: 45%;
+    }
+}
+
+/* Extra small mobile */
+@media (max-width: 360px) {
+    .hero h1 {
+        font-size: 1rem;
     }
 }
