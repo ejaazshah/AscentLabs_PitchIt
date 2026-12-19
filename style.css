@@ -1,60 +1,110 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-a{
-    text-decoration: none;
-    color:white;
-}
-
-li{
-    list-style: none;
-}
-
-
-
-.nav{
-    display: flex;
-    position: sticky;
-    top: 0;
-    justify-content: space-between;
-    align-items: center;
+body {
     width: 100%;
-    /* padding: 2rem; */
-    background-color: rgba(0, 0, 0, 0.9);
+}
+
+a {
+    text-decoration: none;
     color: white;
 }
 
-.nav ul{
+li {
+    list-style: none;
+}
+
+/* ================= NAVBAR ================= */
+
+.nav {
     display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1.5rem;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    gap: 1rem;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
     gap: 2rem;
+}
+
+.nav button {
+    flex-shrink: 0;
+    white-space: nowrap;
     
 }
 
-
+/* ================= HERO ================= */
 
 .hero {
-    border: 10px;
+    position: relative;
     width: 100%;
     min-height: 80vh;
-    background-color: white;
+
+    background-color: #e8ebee;
     background-image: url("./images/123.jfif");
     background-size: cover;
-    background-position: right center;
+    background-position: center;
     background-repeat: no-repeat;
-    background-attachment: scroll;
-    /* padding: 1rem; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 2rem;
+    gap: 1rem;
 }
-h1{
-  /* padding-top: 3rem; */
-  /* margin-top: 6rem; */
+
+.hero h1 {
+    width: 50%;
+    font-size: 2.5rem;
+    line-height: 1.2;
 }
 
+.h4 {
+    width: 50%;
+    font-size: 1.4rem;
+    color: #666;
+}
 
+.p {
+    width: 45%;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
 
-    /* Laptop */
+.btn {
+    font-size: 1.2rem;
+    padding: 0.6rem 1rem;
+    display: inline-block;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+#pre-btn {
+    background-color: #000;
+    color: white;
+}
+
+#explor-btn {
+    background-color: lightgray;
+}
+
+/* ================= LAPTOP ================= */
+
 @media (max-width: 1279px) {
     .nav {
         padding: 1.5rem;
@@ -66,46 +116,59 @@ h1{
 
     .hero {
         min-height: 45vw;
-        background-size: cover;
-        background-position: center;
-        display: flex;
-        align-items: center;
-        padding: 2rem;
     }
 
     .hero h1 {
-        width: 45%;
-        font-size: 2.5rem;
-        margin: 0;
-        padding: 0;
+        font-size: 2.2rem;
+    }
+
+    .h4 {
+        font-size: 1.2rem;
+    }
+
+    .p {
+        font-size: 1rem;
     }
 }
 
-/* Tablet */
+/* ================= TABLET ================= */
+
 @media (max-width: 1023px) {
     .nav {
         padding: 1rem;
     }
 
     .nav ul {
-        gap: 1rem;
+        gap: 0.8rem;
     }
 
     .hero {
-        min-height: 45vw;
-        background-size: cover;
-        background-position: center;
         padding: 1.5rem;
+        min-height: 45vw;
+        background-position: center;
+        gap: 0.75rem;
     }
 
     .hero h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+
+    .h4 {
+        font-size: 1rem;
+    }
+
+    .p {
+        font-size: 0.95rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        /* display: inline-block; */
     }
 }
 
+/* ================= MOBILE ================= */
 
-
-/* Mobile */
 @media (max-width: 768px) {
     .nav {
         padding: 1rem;
@@ -117,32 +180,71 @@ h1{
 
     .hero {
         min-height: 45vw;
+        padding: 1rem;
         background-size: cover;
         background-position: center;
-        padding: 1rem;
+        gap: 0.6rem;
     }
 
     .hero h1 {
         font-size: 1.5rem;
     }
+
+    .h4 {
+        font-size: 0.8rem;
+    }
+
+    .p {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        font-size: 0.8rem;
+        padding: 0.5rem;
+    }
 }
 
-/* Small mobile */
+/* ================= SMALL MOBILE ================= */
+
 @media (max-width: 480px) {
     .hero {
-        min-height: 45vw;
         padding: 0.75rem;
+        gap: 0.5rem;
     }
 
     .hero h1 {
         font-size: 1.2rem;
-        width: 45%;
+    }
+
+    .h4 {
+        font-size: 0.65rem;
+    }
+
+    .p {
+        font-size: 0.75rem;
+    }
+
+    .btn {
+        font-size: 0.7rem;
     }
 }
 
-/* Extra small mobile */
+/* ================= EXTRA SMALL MOBILE ================= */
+
 @media (max-width: 360px) {
+    .hero {
+        padding: 0.5rem;
+    }
+
     .hero h1 {
         font-size: 1rem;
+    }
+
+    .h4 {
+        font-size: 0.6rem;
+    }
+
+    .p {
+        font-size: 0.7rem;
     }
 }
