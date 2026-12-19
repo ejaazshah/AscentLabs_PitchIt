@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     width: 100%;
 }
@@ -17,7 +21,14 @@ li {
     list-style: none;
 }
 
-/* ================= NAVBAR ================= */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+}
 
 .nav {
     display: flex;
@@ -42,10 +53,7 @@ li {
 .nav button {
     flex-shrink: 0;
     white-space: nowrap;
-    
 }
-
-/* ================= HERO ================= */
 
 .hero {
     position: relative;
@@ -92,6 +100,7 @@ li {
     border: none;
     border-radius: 0.5rem;
     cursor: pointer;
+    transition: 0.3s ease;
 }
 
 #pre-btn {
@@ -103,7 +112,248 @@ li {
     background-color: lightgray;
 }
 
-/* ================= LAPTOP ================= */
+#pre-btn:hover {
+    background-color: #333;
+}
+
+#explor-btn:hover {
+    background-color: #bbb;
+}
+
+main {
+    width: 100%;
+}
+
+#features,
+#how-it-works,
+#showcase,
+#specifications,
+#faq,
+#pre-order {
+    width: 100%;
+    padding: 5rem 5%;
+    scroll-margin-top: 100px;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2.8rem);
+    color: #111;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.section-heading p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.features {
+    background-color: #f5f6f7;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 2rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    color: #111;
+}
+
+.feature-card p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.feature-card svg,
+.feature-card i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card svg {
+    width: 32px;
+    height: 32px;
+}
+
+#how-it-works {
+    background-color: white;
+}
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.steps-container img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.steps-container h3 {
+    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+}
+
+.steps-container p {
+    color: #666;
+    line-height: 1.6;
+}
+
+#showcase {
+    background-color: #f5f6f7;
+}
+
+.showcase-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.showcase-container img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.showcase-container h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.showcase-container p {
+    color: #666;
+    line-height: 1.7;
+}
+
+#specifications {
+    background-color: white;
+}
+
+.specifications-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.specifications-container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.specifications-container th,
+.specifications-container td {
+    padding: 1.2rem;
+    border-bottom: 1px solid #ddd;
+    overflow-wrap: anywhere;
+}
+
+.specifications-container th {
+    background-color: #f5f6f7;
+}
+
+#faq {
+    background-color: #f5f6f7;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-container details {
+    background-color: white;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.faq-container summary {
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-container p {
+    margin-top: 1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+#pre-order {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+}
+
+#pre-order h2 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+#pre-order p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+#pre-order button {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#pre-order button:hover {
+    background-color: #ddd;
+}
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 2rem 5%;
+}
 
 @media (max-width: 1279px) {
     .nav {
@@ -129,9 +379,15 @@ li {
     .p {
         font-size: 1rem;
     }
-}
 
-/* ================= TABLET ================= */
+    .features-grid {
+        gap: 1.2rem;
+    }
+
+    .feature-card {
+        padding: 1.5rem;
+    }
+}
 
 @media (max-width: 1023px) {
     .nav {
@@ -163,11 +419,29 @@ li {
 
     .btn {
         font-size: 0.9rem;
-        /* display: inline-block; */
+    }
+
+    #features,
+    #how-it-works,
+    #showcase,
+    #specifications,
+    #faq,
+    #pre-order {
+        padding: 4rem 4%;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .showcase-container {
+        gap: 2rem;
     }
 }
-
-/* ================= MOBILE ================= */
 
 @media (max-width: 768px) {
     .nav {
@@ -202,9 +476,38 @@ li {
         font-size: 0.8rem;
         padding: 0.5rem;
     }
-}
 
-/* ================= SMALL MOBILE ================= */
+    #features,
+    #how-it-works,
+    #showcase,
+    #specifications,
+    #faq,
+    #pre-order {
+        padding: 3rem 1rem;
+    }
+
+    .section-heading {
+        margin-bottom: 2rem;
+    }
+
+    .feature-card {
+        padding: 1.2rem;
+    }
+
+    .feature-card p {
+        font-size: 0.9rem;
+    }
+
+    .steps-container,
+    .showcase-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .showcase-container h3 {
+        font-size: 1.5rem;
+    }
+}
 
 @media (max-width: 480px) {
     .hero {
@@ -227,9 +530,35 @@ li {
     .btn {
         font-size: 0.7rem;
     }
-}
 
-/* ================= EXTRA SMALL MOBILE ================= */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .feature-card {
+        padding: 1.5rem;
+    }
+
+    .section-heading p {
+        font-size: 0.9rem;
+    }
+
+    .specifications-container th,
+    .specifications-container td {
+        padding: 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .faq-container summary {
+        font-size: 1rem;
+    }
+
+    #pre-order button {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
 
 @media (max-width: 360px) {
     .hero {
@@ -247,4 +576,42 @@ li {
     .p {
         font-size: 0.7rem;
     }
+
+    .feature-card {
+        padding: 1rem;
+    }
+
+    .feature-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .features-grid {
+        gap: 0.75rem;
+    }
+
+    #features,
+    #how-it-works,
+    #showcase,
+    #specifications,
+    #faq,
+    #pre-order {
+        padding: 2.5rem 0.75rem;
+    }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .feature-card,
+    .btn,
+    #pre-order button {
+        transition: none;
+    }
+
+    .feature-card:hover {
+        transform: none;
+    }
+}
+    
