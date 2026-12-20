@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A futuristic translation earbuds concept.">
     <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <title>AI Universal AirPods</title>
 </head>
 <body>
-
-    <nav class="nav">
-        <div class="logo">AirPods AI</div>
-
+    <nav class="nav" aria-label="Main navigation">
+        <a class="logo" href="#hero">AirPods AI</a>
         <ul>
             <li><a href="#hero">Home</a></li>
             <li><a href="#features">Features</a></li>
@@ -18,266 +18,103 @@
             <li><a href="#specifications">Specifications</a></li>
             <li><a href="#faq">FAQ</a></li>
         </ul>
-
-        <a href="#pre-order" class="nav-order">Pre-Order</a>
+        <a class="pre-order" href="#pre-order">Pre-Order</a>
+        <details class="mobile-menu">
+            <summary aria-label="Navigation menu">☰</summary>
+            <div class="mobile-links">
+                <a href="#hero">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#specifications">Specifications</a>
+                <a href="#faq">FAQ</a>
+            </div>
+        </details>
     </nav>
-
-    <div class="hero" id="hero">
-        <div class="text-div">
-            <h4 class="h4">THE FUTURE OF COMMUNICATION</h4>
-            <h1>One World. Every Language.</h1>
-            <p class="p">
-                Meet AI Universal AirPods. Experience real-time
-                translation, crystal-clear sound, and effortless
-                conversations without language barriers.
-            </p>
-        </div>
-
-        <a href="#pre-order" class="btn" id="pre-btn">Pre-Order</a>
-        <a href="#features" class="btn" id="explor-btn">Explore Features</a>
-    </div>
-
     <main>
-
+        <section class="hero" id="hero">
+            <div class="text-div">
+                <p class="h4">THE FUTURE OF COMMUNICATION</p>
+                <h1>One World. Every Language.</h1>
+                <p class="p">Meet AI Universal AirPods. Experience real-time translation, crystal-clear sound, and effortless conversations without language barriers.</p>
+                <div class="hero-actions">
+                    <a class="btn" id="pre-btn" href="#pre-order">Pre-Order</a>
+                    <a class="btn" id="explor-btn" href="#features">Explore Features</a>
+                </div>
+            </div>
+        </section>
         <section id="features" class="features">
-
-            <div class="section-heading">
-                <span>FEATURES</span>
-                <h2>Beyond Ordinary Earbuds</h2>
-                <p>Intelligent technology designed to bring the world closer.</p>
-            </div>
-
+            <div class="section-heading"><span>FEATURES</span><h2>Beyond Ordinary Earbuds</h2><p>Intelligent technology designed to bring the world closer.</p></div>
             <div class="features-grid">
-
-                <div class="feature-card">
-                    <h3>Real-Time Translation</h3>
-                    <p>Understand over 100 languages instantly.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Noise Cancellation</h3>
-                    <p>Enjoy crystal-clear conversations anywhere.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Long Battery Life</h3>
-                    <p>Stay connected for up to 48 hours.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>AI Assistant</h3>
-                    <p>Your intelligent personal assistant.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Smart Connectivity</h3>
-                    <p>Connect effortlessly to your devices.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Water Resistance</h3>
-                    <p>Designed for everyday adventures.</p>
-                </div>
-
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">◎</span><h3>Real-Time Translation</h3><p>Understand over 100 languages instantly.</p></article>
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">♫</span><h3>Noise Cancellation</h3><p>Enjoy crystal-clear conversations anywhere.</p></article>
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">ϟ</span><h3>Long Battery Life</h3><p>Stay connected for up to 48 hours.</p></article>
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">✦</span><h3>AI Assistant</h3><p>Your intelligent personal assistant.</p></article>
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">↔</span><h3>Smart Connectivity</h3><p>Connect effortlessly to your devices.</p></article>
+                <article class="feature-card"><span class="feature-icon" aria-hidden="true">♧</span><h3>Water Resistance</h3><p>Designed for everyday adventures.</p></article>
             </div>
-
         </section>
-
         <section id="how-it-works">
-
-            <div class="section-heading">
-                <span>HOW IT WORKS</span>
-                <h2>Connect. Speak. Understand.</h2>
-                <p>Break language barriers in three simple steps.</p>
-            </div>
-
+            <div class="section-heading"><span>HOW IT WORKS</span><h2>Connect. Speak. Understand.</h2><p>Break language barriers in three simple steps.</p></div>
             <div class="features-grid">
-
-                <div class="feature-card">
-                    <span class="step-number">01</span>
-                    <h3>Connect</h3>
-                    <p>
-                        Pair your AI Universal AirPods with your
-                        smartphone using Bluetooth.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <span class="step-number">02</span>
-                    <h3>Speak</h3>
-                    <p>
-                        Select your preferred language and start
-                        speaking naturally.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <span class="step-number">03</span>
-                    <h3>Understand</h3>
-                    <p>
-                        Hear real-time translations directly
-                        through your earbuds.
-                    </p>
-                </div>
-
+                <article class="feature-card"><span class="step-number">01</span><h3>Connect</h3><p>Pair your earbuds with your smartphone using Bluetooth.</p></article>
+                <article class="feature-card"><span class="step-number">02</span><h3>Speak</h3><p>Select your preferred language and start speaking naturally.</p></article>
+                <article class="feature-card"><span class="step-number">03</span><h3>Understand</h3><p>Hear real-time translations directly through your earbuds.</p></article>
             </div>
-
         </section>
-
         <section id="showcase">
-
-            <div class="section-heading">
-                <span>PRODUCT SHOWCASE</span>
-                <h2>Designed for Everyone</h2>
-                <p>One device. Endless possibilities.</p>
+            <div class="section-heading"><span>PRODUCT SHOWCASE</span><h2>Designed for Everyone</h2><p>One device. Endless possibilities.</p></div>
+            <div class="showcase-container">
+                <img src="./images/123.jfif" alt="Concept translation earbuds and charging case" loading="lazy">
+                <div class="use-cases">
+                    <article class="feature-card"><h3>Travel</h3><p>Explore new countries without language barriers.</p></article>
+                    <article class="feature-card"><h3>Business</h3><p>Communicate confidently with international clients.</p></article>
+                    <article class="feature-card"><h3>Education</h3><p>Learn new languages and connect with the world.</p></article>
+                </div>
             </div>
-
-            <div class="features-grid">
-
-                <div class="feature-card">
-                    <h3>Travel</h3>
-                    <p>Explore new countries without language barriers.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Business</h3>
-                    <p>Communicate confidently with international clients.</p>
-                </div>
-
-                <div class="feature-card">
-                    <h3>Education</h3>
-                    <p>Learn new languages and connect with the world.</p>
-                </div>
-
-            </div>
-
         </section>
-
         <section id="specifications">
-
-            <div class="section-heading">
-                <span>SPECIFICATIONS</span>
-                <h2>Powerful Technology Inside</h2>
-                <p>Explore the technology behind AI Universal AirPods.</p>
-            </div>
-
+            <div class="section-heading"><span>SPECIFICATIONS</span><h2>Powerful Technology Inside</h2><p>Proposed specifications for our futuristic concept.</p></div>
             <div class="specifications-container">
-
                 <table>
-                    <thead>
-                        <tr>
-                            <th>Specification</th>
-                            <th>Details</th>
-                        </tr>
-                    </thead>
-
+                    <thead><tr><th scope="col">Specification</th><th scope="col">Details</th></tr></thead>
                     <tbody>
-                        <tr>
-                            <td>Supported Languages</td>
-                            <td>100+ Languages</td>
-                        </tr>
-
-                        <tr>
-                            <td>Battery Life</td>
-                            <td>Up to 48 Hours with Case</td>
-                        </tr>
-
-                        <tr>
-                            <td>Connectivity</td>
-                            <td>Bluetooth 6.0</td>
-                        </tr>
-
-                        <tr>
-                            <td>Charging</td>
-                            <td>USB-C and Wireless Charging</td>
-                        </tr>
-
-                        <tr>
-                            <td>Water Resistance</td>
-                            <td>IPX5</td>
-                        </tr>
-
-                        <tr>
-                            <td>Noise Cancellation</td>
-                            <td>Adaptive ANC</td>
-                        </tr>
-
-                        <tr>
-                            <td>Compatibility</td>
-                            <td>Android and iOS</td>
-                        </tr>
-
-                        <tr>
-                            <td>AI Assistant</td>
-                            <td>Built-in AI Technology</td>
-                        </tr>
+                        <tr><th scope="row">Supported Languages</th><td>100+ Languages</td></tr>
+                        <tr><th scope="row">Battery Life</th><td>Up to 48 Hours with Case</td></tr>
+                        <tr><th scope="row">Connectivity</th><td>Bluetooth 6.0</td></tr>
+                        <tr><th scope="row">Charging</th><td>USB-C and Wireless Charging</td></tr>
+                        <tr><th scope="row">Water Resistance</th><td>IPX5</td></tr>
+                        <tr><th scope="row">Noise Cancellation</th><td>Adaptive ANC</td></tr>
+                        <tr><th scope="row">Compatibility</th><td>Android and iOS</td></tr>
+                        <tr><th scope="row">AI Assistant</th><td>Built-in AI Technology</td></tr>
                     </tbody>
                 </table>
-
             </div>
-
         </section>
-
         <section id="faq">
-
-            <div class="section-heading">
-                <span>FAQ</span>
-                <h2>Frequently Asked Questions</h2>
-                <p>Everything you need to know about our product.</p>
-            </div>
-
+            <div class="section-heading"><span>FAQ</span><h2>Frequently Asked Questions</h2><p>Everything you need to know about our concept.</p></div>
             <div class="faq-container">
-
-                <details>
-                    <summary>How many languages are supported?</summary>
-                    <p>The earbuds are designed to support over 100 languages.</p>
-                </details>
-
-                <details>
-                    <summary>Does it work with Android and iOS?</summary>
-                    <p>Yes, the product is designed for both Android and iOS devices.</p>
-                </details>
-
-                <details>
-                    <summary>How long does the battery last?</summary>
-                    <p>Up to 48 hours of total usage with the charging case.</p>
-                </details>
-
-                <details>
-                    <summary>Are the earbuds waterproof?</summary>
-                    <p>They are designed with IPX5 water resistance, but are not waterproof.</p>
-                </details>
-
-                <details>
-                    <summary>Can I use them for music and phone calls?</summary>
-                    <p>Yes, they support music, phone calls and real-time translation.</p>
-                </details>
-
-                <details>
-                    <summary>Is this product available to purchase?</summary>
-                    <p>This is a futuristic product concept created for a web development project.</p>
-                </details>
-
+                <details><summary>How many languages are supported?</summary><p>The concept supports over 100 languages.</p></details>
+                <details><summary>Does it work with Android and iOS?</summary><p>It is designed for both Android and iOS devices.</p></details>
+                <details><summary>How long does the battery last?</summary><p>Up to 48 hours of total usage with the charging case.</p></details>
+                <details><summary>Are the earbuds waterproof?</summary><p>The proposed IPX5 rating is water-resistant, not waterproof.</p></details>
+                <details><summary>Can I use them for music and phone calls?</summary><p>The concept includes music, calls and translation.</p></details>
+                <details><summary>Is this product available to purchase?</summary><p>No. This is a fictional product created for a web development project.</p></details>
             </div>
-
         </section>
-
         <section id="pre-order">
-
             <h2>The World Is Waiting.</h2>
             <p>Experience a world without language barriers.</p>
-
-            <button type="button">Pre-Order Now</button>
-
+            <details class="order-demo">
+                <summary class="btn">Pre-Order Now</summary>
+                <div class="order-message">This is a demonstration only. The product is fictional and no orders or payments are accepted.</div>
+            </details>
         </section>
-
     </main>
-
     <footer>
-        <p>AI Universal AirPods</p>
+        <a class="footer-brand" href="#hero">AirPods AI</a>
         <p>One World. Every Language.</p>
-        <p>© 2026 AI Universal AirPods. Concept Project.</p>
+        <div class="footer-links"><a href="#features">Features</a><a href="#how-it-works">How it Works</a><a href="#specifications">Specifications</a><a href="#faq">FAQ</a></div>
+        <p>© 2026 AI Universal AirPods. Independent concept project, not affiliated with Apple.</p>
     </footer>
-
 </body>
 </html>
